@@ -8,3 +8,12 @@
 <br>
 • **Saleem & Logothetis ([McLaren et al., 2009](http://www.sciencedirect.com/science/article/pii/S1053811908011762))**<br>
 <sub>The Saleem & Logothetis atlas (Saleem and Logothetis, 2012) was generated based on both histology and in-vivo MRI of a single rhesus macaque (male, 4 years old, 4.9kg). A digital volume created from this atlas is in the works (David Leopold, personal communication), but for now there are already T1, T2 and probabilistic tissue prior templates aligned to Saleem-Logothetis space, which were created from the average of 112 rhesus macaque brains (McLaren et al., 2009).</sub><br>
+<br>
+***
+**References**<br>
+<sub>Frey, S., Pandya, D.N., Chakravarty, M.M., Bailey, L., Petrides, M., and Collins, D.L. (2011). An MRI based average macaque monkey stereotaxic atlas and space (MNI monkey space). Neuroimage 55, 1435-1442.<br>
+Ilinsky, I.A., Kultas-Ilinsky, K., and Knosp, B. (2002). Stereotactic atlas of the Macaca mulatta thalamus and adjacent basal ganglia nuclei. Springer.<br>
+Mclaren, D.G., Kosmatka, K.J., Oakes, T.R., Kroenke, C.D., Kohama, S.G., Matochik, J.A., Ingram, D.K., and Johnson, S.C. (2009). A population-average MRI-based atlas collection of the rhesus macaque. Neuroimage 45, 52-59.<br>
+Paxinos, G., Huang, X.-F., and Toga, A.W. (1999). The rhesus monkey brain in stereotaxic coordinates.<br>
+Rohlfing, T., Kroenke, C.D., Sullivan, E.V., Dubach, M.F., Bowden, D.M., Grant, K.A., and Pfefferbaum, A. (2012). The INIA19 template and NeuroMaps atlas for primate brain image parcellation and spatial normalization. Frontiers in neuroinformatics 6.<br>
+Saleem, K.S., and Logothetis, N.K. (2012). A combined MRI and histology atlas of the rhesus monkey brain in stereotaxic coordinates. Academic Press.</sub><br>
