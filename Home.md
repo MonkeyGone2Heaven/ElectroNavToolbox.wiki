@@ -3,7 +3,7 @@
 
 ***
 
-<font size="6">ElectroNav Toolbox is a collection of Matlab functions that are designed to assist with neurophysiological experiments involving acute electrode penetrations through implanted dural recording chambers. Specifically, ElectroNav allows researchers to visualize the spatial location of the electrode tip and contacts relative to brain structures, either from a publicly available digital atlas or an MRI of the individual subject.
+<font size="6">ElectroNav Toolbox is a collection of Matlab functions designed to assist with the execution and analysis of neurophysiological experiments involving acute electrode penetrations through implanted dural recording chambers. ElectroNav allows real-time virtual visualization of the spatial location of the electrode tip and contacts relative to brain structures, using publicly available digital atlases or MRI of the individual subject. This is particularly useful when recordings from subcortical targets, or structures for which functional organization is not well established. 
 
 ***
 
