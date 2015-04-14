@@ -1,4 +1,4 @@
-![ElectroNav (Version 1.0)](https://raw.githubusercontent.com/MonkeyGone2Heaven/ElectroNavToolbox/master/Documentation/Images/ElectroNav_5.png)<br>
+![ElectroNav (Version 1.0)](https://raw.githubusercontent.com/MonkeyGone2Heaven/ElectroNavToolbox/master/Documentation/ElectroNavLogo1.png)<br>
 <b>A MATLAB Toolbox for MRI-guided electrode navigation<b/>
 
 ***
